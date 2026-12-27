@@ -1,0 +1,36 @@
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*_ed25519
+*_rsa
+secrets/
+
+# Datos reales: pueden contener IPs, usuarios o credenciales
+*.log
+*.pcap
+data/
+reports/private/
+!tests/fixtures/**
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Wazuh: secretos generados en el servidor
+wazuh/generated/
+wazuh/certs/

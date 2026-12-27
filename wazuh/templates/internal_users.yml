@@ -1,0 +1,17 @@
+---
+# Solo los dos usuarios necesarios; se omiten los de demostracion
+_meta:
+  type: "internalusers"
+  config_version: 2
+
+admin:
+  hash: "__ADMIN_HASH__"
+  reserved: true
+  backend_roles:
+  - "admin"
+  description: "Administrador"
+
+kibanaserver:
+  hash: "__DASHBOARD_HASH__"
+  reserved: true
+  description: "Usuario interno del panel"
